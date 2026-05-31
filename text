@@ -1,0 +1,122 @@
+Dom nedir?
+DOM (Document Object Model),web sayfalarinin yapisini,icerigni ve davranislarini programlama ile temsil eden bir arayuzdur.HTML ogelerini agaca benzer yapida duzenler ve javascript gibi dillerle etkilesim saglar.
+Dinamik icerik eklemek,stil degisiklikleri yapmak,kullanici etkileşimlerini işlemek ve formlar gibi web sayfası işlevlerini yönetmek için kullanılır.
+AJAX ile dinamik içerik yüklemeyi ve sayfa gezintisini kontrol etmeyi sağlar. Web geliştirme sürecinde, DOM web sayfalarını etkileşimli ve dinamik hale getirmek için temel bir bileşen olarak kullanılır.
+
+React nedir?
+React, kullanıcı arayüzleri oluşturmak için kullanılan, Facebook tarafından geliştirilen açık kaynaklı bir JavaScript kütüphanesidir. Özellikle modern web geliştirme süreçlerinde sıkça tercih edilen React, bileşen (component) tabanlı mimarisi sayesinde geliştiricilere yeniden kullanılabilir ve yönetilebilir kodlar yazma imkanı sunar.
+
+Reactin en büyük avantajlarından biri, Virtual DOM (Sanal DOM) teknolojisi ile performansı artırmasıdır. Geleneksel yöntemlerde her değişiklikte tüm sayfa yeniden işlenirken, React yalnızca değişen bileşenleri güncelleyerek hızlı ve verimli bir yapı sunar.
+
+Ayrıca, React Hooks, JSX, State Management, Redux, Next.js gibi kavramlar ve araçlar sayesinde React, dinamik ve ölçeklenebilir projeler geliştirmek isteyenler için güçlü bir çözümdür. Tek sayfalık uygulamalar (SPA – Single Page Application) geliştirmek için ideal olan React, aynı zamanda React Native ile mobil uygulama geliştirme süreçlerinde de kullanılır.
+
+Kullanıcı arayüzü oluşturmak için kullanılan React en çok tercih edilen JavaScript kütüphanesidir. Aracın bileşenleri Facebook tarafından geliştirilmiş ve 2013 yılında açık kaynak kodlu bir JavaScript olarak piyasaya sunulmuştur. Netflix, American Express, WhatsApp ve Instagram gibi büyük şirketler tarafından da kullanılan React kullanımı kolay bir araçtır. Kullanıcı arayüzü görevlerini verimli şekilde tamamlamaya odaklanan araç, birkaç gün kullanım sonucunda kolayca anlaşılabilir.
+
+React, bir JavaScript kütüphanesi veya bir framework olarak kullanılan bir kütüphane, web uygulamalarını geliştirmek için kullanılır. Reactin temel fikri, sanal DOM (Virtual DOM) ve gerçek DOM (Real DOM) kavramlarına dayanır.
+
+Real DOM (Gerçek DOM): Gerçek DOM, tarayıcıda bulunan ve web sayfasının temsil edildiği gerçek HTML ağacıdır, ancak doğrudan değişiklik yapmak işlemci kaynaklarını tüketebilir ve performans sorunlarına yol açabilir. React, Sanal DOM kullanarak gerçek DOM’a yapılan işlemleri minimize eder.
+
+Virtual DOM (Sanal DOM):Sanal DOM, Reactin performansı artırmak için kullandığı bir kavramdır.Real domun bir kopyasidir. Web uygulamasının kullanıcı arayüzünü temsil eden hafızadaki bir veri yapısıdır. React, olaylar veya durum değişiklikleri olduğunda Sanal DOM ile gerçek DOM arasındaki farkı hesaplar ve yalnızca değişen kısımları günceller. Bu, işlem maliyetini azaltarak uygulamanın hızını artırır.
+Virtual DOM (Sanal DOM), React gibi JavaScript kütüphanelerinde veya framework’lerinde performans artışı ve daha etkili bir UI (Kullanıcı Arayüzü) güncelleme süreci sağlamak için kullanılan bir konsepttir. Bu konsept, sayfadaki gerçek DOM’a (Document Object Model) benzer bir yapı oluşturarak çalışır, ancak bu yapı tamamen bellekte sanal bir temsilidir.
+React, bir bileşenin durumu değiştiğinde veya bir kullanıcı etkileşimine tepki olarak UI-yi güncellediğinde Virtual DOM kullanır.
+
+Render ve Virtual DOM Oluşturma:
+
+Bir bileşenin durumu değiştiğinde veya başlangıçta render edildiğinde, React, bu bileşenin Virtual DOM temsilini oluşturur.
+Bu Virtual DOM, gerçek DOM’a tam olarak benzeyen bir ağaç yapısıdır ancak sadece bellekte bulunur.
+Differences (Farklar) Tespiti:
+
+React, bir bileşenin durumu değiştiğinde yeni Virtual DOM’u oluşturur ve eski Virtual DOM ile karşılaştırır.
+Farklar (değişiklikler) tespit edilir.
+Diffing (Farkları Bulma) ve Reconciliation (Uyuşma):
+
+React, Virtual DOM’daki farkları belirler ve sadece değişen kısımları gerçek DOM’a uygular.
+Bu işlem, tüm sayfanın tekrar çizilmesine gerek olmadan sadece değişikliklerin uygulanmasını sağlar.
+Bu süreç, “reconciliation” olarak adlandırılır.
+Gerçek DOM Güncelleme:
+
+React, farkları belirledikten sonra sadece değişen kısımları gerçek DOM’a uygular.
+Bu, sayfanın genel performansını artırır çünkü sadece değişen kısımlar güncellenir, diğer kısımlar tekrar çizilmez.
+Virtual DOM’un bu süreçleri kullanması, sayfa üzerindeki DOM manipülasyonlarını minimize ederek uygulamanın daha hızlı ve verimli çalışmasına olanak tanır. React, bu sayede UI güncellemelerini daha etkili bir şekilde yönetir ve geliştiricilere daha performanslı bir deneyim sunar.
+
+Real DOM ve Virtual DOM Arasındaki Temel Farklar
+Doğrudan İşlem Yapma vs. Soyutlama:
+
+Gerçek DOM: Gerçek DOM, tarayıcıda bulunan ve web sayfasının fiziksel temsilidir. Web uygulamaları, gerçek DOM üzerinde doğrudan işlem yaparak kullanıcı arayüzünü günceller. Ancak bu, performans sorunlarına yol açabilir.
+
+Sanal DOM: Sanal DOM, gerçek DOM’a soyut bir katmandır. Web uygulamaları, Sanal DOM üzerinde işlem yapar ve sonra Sanal DOM, gerçek DOM ile karşılaştırılarak değişikliklerin optimize bir şekilde uygulanmasını sağlar.
+
+İşlem Maliyeti:
+
+Gerçek DOM: Gerçek DOM doğrudan değişiklikleri uyguladığı için her bir değişiklik, tarayıcıda maliyetli işlemcileri ve yeniden çizimi gerektirebilir. Bu, büyük ve karmaşık uygulamalarda performans sorunlarına yol açabilir.
+
+Sanal DOM: Sanal DOM, değişiklikleri toplu olarak işlediği için, sadece gerçekten değişen kısımları günceller. Bu, işlem maliyetini minimize eder ve performansı artırır.
+
+Hız ve Verimlilik:
+
+Gerçek DOM: Gerçek DOM ile çalışmak, web uygulamalarının daha yavaş çalışmasına ve daha fazla kaynak tüketmesine neden olabilir.
+
+Sanal DOM: Sanal DOM, web uygulamalarının daha hızlı çalışmasına ve daha az kaynak tüketmesine yardımcı olur, bu da daha akıcı bir kullanıcı deneyimi sağlar.
+
+Diff Algoritması:
+
+Gerçek DOM: Gerçek DOM, özellikle büyük ağaçlarda verimli fark analizi yapma yeteneğine sahip değildir.
+
+Sanal DOM: Sanal DOM, fark analizi yapmak için etkili bir algoritmaya sahiptir ve değişiklikleri optimize bir şekilde uygular.
+
+Verilerin Tutulması:
+
+Gerçek DOM: Gerçek DOM, verileri tutmaz; bu nedenle her güncelleme sırasında veriler yeniden çekilmelidir.
+
+Sanal DOM: Sanal DOM, verileri bellekte saklar ve verilere daha hızlı erişim sağlar.
+
+Virtual DOM’un Avantajları ve Dezavantajları
+Avantajlar:
+
+Performans İyileştirmesi: Virtual DOM, gerçek DOM işlemlerini minimize ederek web uygulamalarının performansını artırır. Sadece değişen kısımlar güncellenir, böylece gereksiz işlem maliyetleri azalır.
+
+Daha Verimli Güncellemeler: Sanal DOM, gerçek DOM ile karşılaştırılarak güncellenmesi gereken öğeleri belirler. Bu, daha az ağ trafiği ve daha hızlı güncellemeler anlamına gelir.
+
+Bellekte Veri Saklama: Sanal DOM, verileri hafızada saklar ve bu nedenle verilere daha hızlı erişim sağlar. Gerçek DOM bu tür bir veri saklama sağlamaz.
+
+Bağımsızlık: Sanal DOM, tarayıcı bağımsızdır. Bu, React gibi kütüphanelerin veya çerçevelerin farklı tarayıcılarda ve platformlarda tutarlı bir şekilde çalışmasına yardımcı olur.
+
+Geliştirici Dostu: Sanal DOM, geliştiricilerin daha kolay ve organize bir şekilde kod yazmalarına yardımcı olur. Değişikliklerin yönetimi ve güncellenmesi daha sezgisel hale gelir.
+
+Dezavantajlar:
+
+Ekstra Soyutlama: Sanal DOM, gerçek DOM ile ek bir soyutlama katmanıdır. Bu ekstra katman, uygulamanın daha karmaşık hale gelmesine neden olabilir.
+
+İlk Yükleme Zamanı: İlk yükleme sırasında Sanal DOM için ekstra işlem maliyeti gerekebilir, bu nedenle küçük uygulamalarda bu avantajlar daha az belirgin olabilir.
+
+Öğrenme Eğrisi: Yeni başlayanlar için Sanal DOM konsepti, başlangıçta karmaşık gelebilir ve öğrenme eğrisi olabilir.
+
+Bellek Kullanımı: Sanal DOM, verileri bellekte saklar, bu da daha fazla bellek kullanımına yol açabilir. Ancak bu genellikle modern tarayıcılar için sorun teşkil etmez.
+
+Tasarım Kararları: Sanal DOM kullanırken, doğru tasarım kararları almak önemlidir. Yanlış kullanıldığında, performans sorunlarına yol açabilir.
+
+React Dışında Diğer Frameworklerde Virtual DOM Kullanımı
+React, Virtual DOM kavramını popüler hale getiren ilk JavaScript kütüphanelerinden biri olsa da, başka bazı JavaScript framework’leri ve kütüphaneleri de Virtual DOM’u benzer şekillerde veya benzer kavramlarla kullanır. Bunlardan bazıları:
+
+Vue.js: Vue.js, bir JavaScript framework’üdür ve React benzeri bir sanal DOM yaklaşımı kullanır. Vue’nun temel fikri, gerçek DOM yerine bir Sanal DOM kullanarak performansı artırmaktır. Vue.js, veri değişikliklerini izleyen bir Sanal DOM kullanarak, verilere bağlı bileşenleri günceller.
+
+Mithril: Mithril, hafif bir JavaScript framework’üdür ve benzer bir Virtual DOM kavramını kullanır. Mithril, tek sayfa uygulamalarını geliştirmek için hızlı ve verimli bir şekilde çalışır. Sanal DOM, Mithril’in performansı ve hızlı güncellemeleri sağlamasına yardımcı olur.
+
+Preact: Preact, React ile uyumlu bir şekilde çalışan hafif bir alternatif bir JavaScript kütüphanesidir. Preact, Virtual DOM kullanarak React benzeri bir geliştirme deneyimi sunar ve daha küçük boyutta bir kütüphane olmasıyla bilinir.
+
+Svelte: Svelte, birçok modern JavaScript framework’ünden farklı bir yaklaşım benimseyen bir framework’dür. Svelte, kodun derleme sırasında optimize edildiği bir yaklaşım sunar ve Virtual DOM yerine “compile-time” işlemler kullanır. Bu, uygulamanın çalışma zamanındaki performansı artırabilir.
+
+Inferno: Inferno, React benzeri bir Virtual DOM kavramı kullanır ve performans odaklı bir JavaScript framework’üdür. Inferno, daha hızlı güncellemeler ve daha düşük bellek tüketimi sağlamak için Sanal DOM’u etkili bir şekilde kullanır.
+
+Özetle React, web geliştirme için kullanılan bir JavaScript kütüphanesidir ve performansı artırmak için Virtual DOM konseptini kullanır. Virtual DOM, gerçek DOM işlemlerini minimize ederek web uygulamalarının daha hızlı çalışmasını sağlar. Bu soyutlama katmanı, sadece değişen kısımları güncelleyerek işlem maliyetini azaltır ve daha verimli bir kullanıcı deneyimi sunar.
+
+
+Babel Js Nedir? 
+JavaScript geliştikçe ve yeni özellikler eklendikçe eski tarayıcılar ile bir uyum sorunu oluşturmaktadır. ECMAScript 2015+ kodlarının eski tarayıcılar ile çalışması için bu kodları onların anlayacağı şekilde düzenlemek gerekiyor. Aksi halde yeni sürüm JavaScript kodları eski tarayıcılarda çalışmayacaktır.
+
+Tüm bilgisayar kullanıcıları tarayıcılarını güncel tutmadığı için şuanda büyük bir kitle eski sürüm tarayıcı kullanıyor. Bu nedenlede eğer sayfamızın / kodlarımızın daha çok sistemde doğru çalışmasını istiyorsak bu kodları ya eski JavaScript sürümlerine uygun yazacağız veya Babel JS gibi bir kompiler ile eski sürümlere uygun hale getireceğiz.
+
+Babeljs ECMAScript 2015+ standartlarına yazılan kodların eski nesil tarayıcılar ile çalışması için gerekli kod dönüştürmeyi (compile) bizim için yapar.
+
+BabejJS Nasıl Kullanılır?
+Farklı araçlar ile Babel Js kullanılabilir. Mesela konsol üzerinden (CLI), Ember, Nodemon, Node, Electron gibi. Benzer şekilde çalışsalar da kendi aralarında bazı farklılıklar olabilir. Bu nedenle BabelJS setup sayfasından bu konuda tam bilgi alınabilir. Biz burada konsol üzerinden nasıl işlem yapılacağını ve bu işlemi yaparken nelere dikkat etmemiz gerektiği üzerinde duracağız. Bunları öğrendiğinizde istediğiniz araca ve kütüphane ile birlikte BabelJSyi kullanmanız oldukça kolay olacaktır.
